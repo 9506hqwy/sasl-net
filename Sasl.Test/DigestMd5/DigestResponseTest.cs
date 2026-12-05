@@ -1,5 +1,6 @@
 ﻿namespace Sasl.DigestMd5.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class DigestResponseTest
 {
@@ -393,3 +394,4 @@ public class DigestResponseTest
         };
     }
 }
+#pragma warning restore CA1515

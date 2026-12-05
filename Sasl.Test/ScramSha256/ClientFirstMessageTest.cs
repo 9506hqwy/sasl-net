@@ -1,5 +1,6 @@
 ﻿namespace Sasl.ScramSha256.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class ClientFirstMessageTest
 {
@@ -66,3 +67,4 @@ public class ClientFirstMessageTest
         Assert.AreEqual("n,,n=u,r=", msg.ToQueryString());
     }
 }
+#pragma warning restore CA1515

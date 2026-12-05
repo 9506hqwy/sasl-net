@@ -1,5 +1,6 @@
 ﻿namespace Sasl.DigestMd5.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class ResponseAuthTest
 {
@@ -17,3 +18,4 @@ public class ResponseAuthTest
         Assert.IsNotNull(exc);
     }
 }
+#pragma warning restore CA1515

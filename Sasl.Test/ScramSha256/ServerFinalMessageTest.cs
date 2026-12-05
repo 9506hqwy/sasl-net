@@ -1,5 +1,6 @@
 ﻿namespace Sasl.ScramSha256.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class ServerFinalMessageTest
 {
@@ -30,3 +31,4 @@ public class ServerFinalMessageTest
         Assert.AreEqual("a", msg.Verifier);
     }
 }
+#pragma warning restore CA1515

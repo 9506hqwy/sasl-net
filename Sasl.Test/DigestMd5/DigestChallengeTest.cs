@@ -1,5 +1,6 @@
 ﻿namespace Sasl.DigestMd5.Test;
 
+#pragma warning disable CA1515
 [TestClass]
 public class DigestChallengeTest
 {
@@ -206,3 +207,4 @@ public class DigestChallengeTest
         Assert.AreEqual("\"xyz\"", challenge.Tokens!["abc"]);
     }
 }
+#pragma warning restore CA1515
